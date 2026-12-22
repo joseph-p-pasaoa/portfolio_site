@@ -48,6 +48,8 @@ const ProjectsPage = ({ history, location }) => {
             id={index}
             urlRepo={project.urlRepo}
             urlLive={project.urlLive}
+            demoLabel={project.demoLabel}
+            demoOffline={project.demoOffline}
             name={project.name}
             description={project.description}
             role={project.role}

@@ -6,11 +6,41 @@ Projects Data | Portfolio Site
 
 export const projectsData = [
   {
+    name: "Conway's Game of Life: A Tribute",
+    description: `A personal implementation of Conway's Game of Life, under current development, using Typescript and React, looking towards statistics collection and data presentation.`,
+    screencapUrl: "proj-conways-main.png",
+    urlLive: "https://tribute-to-conway.netlify.app/",
+    urlRepo: "https://github.com/joseph-p-pasaoa/conways-game-of-life--react-ts",
+    techs: [
+      "React 16.13.1",
+      "Typescript 3.9.5",
+      "Javascript ES5+",
+      "Node.js 12.5.0",
+      "SCSS (Node-Sass 4.14.1)",
+      "Material-UI 4.10.2",
+      "CSS3",
+      "HTML5"
+    ],
+    role: "personal build",
+    difficulties: `Trying to figure out a system of visually building the matrix board with CSS3 but also with performance in mind has been an unexpected challenge. For one thing, discovered that using vmin for individual cells width and height can slow down responsiveness slightly. Falling back to only responsively sizing the matrix and then sizing the cells to match is a current point.`,
+    wins: `I feel this is one of my cleanest builds to date with components separated by logic and/or design-function. Hard typing with Typescript has been a fun constant challenge, especially typing non-primitives and shaping interfaces. So far, I find the app is already fun to interact with, notably with its realtime responsiveness in its controls.`,
+    features: [
+      "object-oriented programming: class-contained business logic",
+      "hard-typed via Typescript compiler",
+      "fully screen media responsive leveraging SCSS and responsive practices",
+      "can run selectively between 3s and 1/20s between generations",
+      "speed range input with marked detentes using HTML5 and JS",
+      "interactive through control panel and direct clicking, while running or halted",
+      "clean and responsive user interface"
+    ]
+  },
+  {
     name: "Endeavor",
     description: `Endeavor is a software platform empowering organizations to manage their volunteer workforce amid events seamlessly.`,
     screencapUrl: "proj-endeavor-admin-dash.jpg",
-    urlLive: "https://endeavor-app.herokuapp.com/",
-    urlRepo: "https://github.com/joseph-p-pasaoa/Endeavor",
+    urlLive: "https://www.youtube.com/watch?v=OCiUcRd6P40",
+    demoLabel: "Watch demo",
+    urlRepo: "https://github.com/joseph-p-pasaoa/endeavor--fs-web--clone",
     techs: [
       "PostgreSQL 12.1",
       "React 16.13.1",
@@ -60,39 +90,11 @@ export const projectsData = [
     ]
   },
   {
-    name: "Conway's Game of Life: A Tribute",
-    description: `A personal implementation of Conway's Game of Life, under current development, using Typescript and React, looking towards statistics collection and data presentation.`,
-    screencapUrl: "proj-conways-main.png",
-    urlLive: "https://tribute-to-conway.netlify.app/",
-    urlRepo: "https://github.com/joseph-p-pasaoa/conways-game-of-life--react-ts",
-    techs: [
-      "React 16.13.1",
-      "Typescript 3.9.5",
-      "Javascript ES5+",
-      "Node.js 12.5.0",
-      "SCSS (Node-Sass 4.14.1)",
-      "Material-UI 4.10.2",
-      "CSS3",
-      "HTML5"
-    ],
-    role: "personal build",
-    difficulties: `Trying to figure out a system of visually building the matrix board with CSS3 but also with performance in mind has been an unexpected challenge. For one thing, discovered that using vmin for individual cells width and height can slow down responsiveness slightly. Falling back to only responsively sizing the matrix and then sizing the cells to match is a current point.`,
-    wins: `I feel this is one of my cleanest builds to date with components separated by logic and/or design-function. Hard typing with Typescript has been a fun constant challenge, especially typing non-primitives and shaping interfaces. So far, I find the app is already fun to interact with, notably with its realtime responsiveness in its controls.`,
-    features: [
-      "object-oriented programming: class-contained business logic",
-      "hard-typed via Typescript compiler",
-      "fully screen media responsive leveraging SCSS and responsive practices",
-      "can run selectively between 3s and 1/20s between generations",
-      "speed range input with marked detentes using HTML5 and JS",
-      "interactive through control panel and direct clicking, while running or halted",
-      "clean and responsive user interface"
-    ]
-  },
-  {
     name: "Greenlist",
     description: `Greenlist is a scalable full-stack registry, directory, and forum application intented to enable fashion designers and brands to find suppliers of eco-friendly green materials, and to facilitate networking within the fashion community for material reclaim.`,
     screencapUrl: "proj-greenlist-profile.png",
     urlLive: "https://greenlist-pursuit.herokuapp.com/",
+    demoOffline: true,
     urlRepo: "https://github.com/joseph-p-pasaoa/greenlist__FSWeb",
     techs: [
       "PostgreSQL 12.1",
@@ -131,6 +133,7 @@ export const projectsData = [
     description: "SuitApp is a social media application founded on the idea of bringing together the most passionate and creative minds in the world of Cosplay and giving them the tools to reach a wide audience of fans who appreciate and celebrate their work.",
     screencapUrl: "proj-suitapp-screen-feed.png",
     urlLive: "https://suit-app.herokuapp.com/",
+    demoOffline: true,
     urlRepo: "https://github.com/joseph-p-pasaoa/suitApp__FullStack",
     techs: [
       "PostgreSQL 12.1",
@@ -166,6 +169,7 @@ export const projectsData = [
     description: "Bingebook is a full-stack binge-facilitating social networking app. Users are able to keep track of shows they're currently watching, shows they have finshed watching, and shows they keep on a To Watch list. Each user-to-show binge is commentable so Bingebook can be an effective solution for recommendations and discussion.",
     screencapUrl: "proj-bingebook-search.png",
     urlLive: "https://bingebook.herokuapp.com/",
+    demoOffline: true,
     urlRepo: "https://github.com/joseph-p-pasaoa/bingebook__FSWeb",
     techs: [
       "PostgreSQL 12.1",
@@ -230,7 +234,7 @@ export const projectsData = [
     name: "Click, Pass the Cent",
     description: "Click, Pass the Cent is an addictive clicker game built with the React framework. The goal of the game is to try to go over 100 with the highest score and in the fastest time.",
     screencapUrl: "proj-clickpassthecent-almost.png",
-    urlLive: "https://clickpassthecent.netlify.com/",
+    urlLive: "https://clickpassthecent.netlify.app/",
     urlRepo: "https://github.com/joseph-p-pasaoa/click_pass_the_cent__React",
     techs: [
       "React 16.12.0",

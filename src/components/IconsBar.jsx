@@ -10,7 +10,8 @@ import React, { useState, useEffect } from 'react';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import Fade from 'react-reveal/Fade';
 
-const { joeysResume } = require('../helpers/importsRef.js');
+// Resume link disabled until the PDF's links are fixed
+// const { joeysResume } = require('../helpers/importsRef.js');
 
 
 /* MAIN */
@@ -49,7 +50,7 @@ const IconsBar = () => {
           <FontAwesomeIcon icon={["fab", "linkedin"]} className="faicon--iconbar" />
         </a>
         {/* <div style={{ height: ".7rem" }}></div> */}
-        <a
+        {/* <a
           href={joeysResume}
           className="link-faicon link-faicon--resume"
           data-name="Resume"
@@ -57,7 +58,7 @@ const IconsBar = () => {
           rel="noopener noreferrer"
         >
           <FontAwesomeIcon icon={["far", "file-alt"]} className="faicon--iconbar" />
-        </a>
+        </a> */}
         {/* <Link
           to={`/contactme`}
           className="link-faicon"

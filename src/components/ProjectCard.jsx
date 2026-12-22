@@ -17,6 +17,8 @@ const ProjectCard = ({
   id,
   urlRepo,
   urlLive,
+  demoLabel = "Demo",
+  demoOffline,
   name,
   description,
   role,
@@ -67,14 +69,18 @@ const ProjectCard = ({
                       >
                         Repo
                       </a>
-                      <a
-                        href={urlLive}
-                        className="myButton"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                      >
-                        Demo
-                      </a>
+                      {demoOffline ? (
+                        <span className="card--project__offline">Live demo offline</span>
+                      ) : (
+                        <a
+                          href={urlLive}
+                          className="myButton"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          {demoLabel}
+                        </a>
+                      )}
                   </div>
               </div>
           </div>

@@ -8,8 +8,7 @@ APP MAIN Component | Portfolio Site
 // mobile friendly
 
 /* IMPORTS */
-    import React, { useEffect } from 'react';
-    import axios from 'axios';
+    import React from 'react';
     import { Switch, Route, useRouteMatch } from 'react-router-dom';
     import { library } from '@fortawesome/fontawesome-svg-core';
     import { faEdit, faFileAlt } from '@fortawesome/free-regular-svg-icons';
@@ -45,20 +44,6 @@ APP MAIN Component | Portfolio Site
 /* MAIN */
 const App = () => {
   const atHome = useRouteMatch({ exact: true, path: "/" });
-
-  useEffect(() => {
-    const serverPings = () => {
-      const urlsArray = [
-        "https://suit-app.herokuapp.com/static/media/suitApp-Logo-Space.8e54c579.png",
-      ];
-      const getsArray = urlsArray.map(url => axios.get(url));
-      Promise.all(getsArray)
-        .then(res => console.log(res))
-        .catch(error => console.log("error: ", error))
-      ;
-    }
-    serverPings();
-  }, [])
 
 
   return (
