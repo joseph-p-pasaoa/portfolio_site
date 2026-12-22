@@ -52,7 +52,7 @@ const ProjectCard = ({
           <div className="cp__middlerow text">
               <div className="card--project__images">
                   <img
-                    src={process.env.PUBLIC_URL + "/images/projects/" + screencapUrl}
+                    src={import.meta.env.BASE_URL + "images/projects/" + screencapUrl}
                     alt={`${name} screencap`}
                     className="screencap"
                     id={id}
@@ -111,12 +111,12 @@ const ProjectCard = ({
       */}
       {/*
         <ImageSlider>
-          <div data-src={process.env.PUBLIC_URL + "/images/projects/" + screencapUrl} />
+          <div data-src={import.meta.env.BASE_URL + "images/projects/" + screencapUrl} />
         </ImageSlider>
       */}
       {/*
         <img
-          src={process.env.PUBLIC_URL + "/images/projects/" + screencapUrl}
+          src={import.meta.env.BASE_URL + "images/projects/" + screencapUrl}
           alt={`${name} screencap`}
           className="screencap"
           id={id}

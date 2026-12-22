@@ -11,7 +11,7 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import Fade from 'react-reveal/Fade';
 
 // Resume link disabled until the PDF's links are fixed
-// const { joeysResume } = require('../helpers/importsRef.js');
+// import { joeysResume } from '../helpers/importsRef.js';
 
 
 /* MAIN */
