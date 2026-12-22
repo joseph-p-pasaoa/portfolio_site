@@ -11,43 +11,43 @@ import Fade from 'react-reveal/Fade';
 
 import PageHeader from '../components/PageHeader';
 
-const iconJs = require('../assets/images/icons/js.svg');
-const iconHtml = require('../assets/images/icons/html5.png');
-const iconCss = require('../assets/images/icons/css3.png');
-const iconScss = require('../assets/images/icons/scss.png');
-const iconPsql = require('../assets/images/icons/postgresql.png');
-const iconHeroku = require('../assets/images/icons/heroku.svg');
-const iconNetlify = require('../assets/images/icons/netlify.png');
-const iconFirebase = require('../assets/images/icons/firebase-logo.svg');
+import iconJs from '../assets/images/icons/js.svg';
+import iconHtml from '../assets/images/icons/html5.png';
+import iconCss from '../assets/images/icons/css3.png';
+import iconScss from '../assets/images/icons/scss.png';
+import iconPsql from '../assets/images/icons/postgresql.png';
+import iconHeroku from '../assets/images/icons/heroku.svg';
+import iconNetlify from '../assets/images/icons/netlify.png';
+import iconFirebase from '../assets/images/icons/firebase-logo.svg';
 
-const iconReact = require('../assets/images/icons/react.svg');
-const iconRedux = require('../assets/images/icons/redux.svg');
-const iconRouter = require('../assets/images/icons/react router.png');
-const iconExpress = require('../assets/images/icons/express-original.svg');
-const iconNode = require('../assets/images/icons/nodejs color.svg');
-const iconGatsby = require('../assets/images/icons/gatsbyjs.svg');
+import iconReact from '../assets/images/icons/react.svg';
+import iconRedux from '../assets/images/icons/redux.svg';
+import iconRouter from '../assets/images/icons/react router.png';
+import iconExpress from '../assets/images/icons/express-original.svg';
+import iconNode from '../assets/images/icons/nodejs color.svg';
+import iconGatsby from '../assets/images/icons/gatsbyjs.svg';
 
-const iconGit = require('../assets/images/icons/git.png');
-const iconGithub = require('../assets/images/icons/github.svg');
-const iconJest = require('../assets/images/icons/jestjs.svg');
-const iconChromeDT = require('../assets/images/icons/chrome devtools.png');
-const iconFFDeveloper = require('../assets/images/icons/firefox developer.png');
-const iconVSCode = require('../assets/images/icons/vscode.svg');
-const iconNpm = require('../assets/images/icons/npm.svg');
-const iconPostman = require('../assets/images/icons/postman.svg');
+import iconGit from '../assets/images/icons/git.png';
+import iconGithub from '../assets/images/icons/github.svg';
+import iconJest from '../assets/images/icons/jestjs.svg';
+import iconChromeDT from '../assets/images/icons/chrome devtools.png';
+import iconFFDeveloper from '../assets/images/icons/firefox developer.png';
+import iconVSCode from '../assets/images/icons/vscode.svg';
+import iconNpm from '../assets/images/icons/npm.svg';
+import iconPostman from '../assets/images/icons/postman.svg';
 
-const iconFigma = require('../assets/images/icons/figma.png');
-const iconPhotoshop = require('../assets/images/icons/photoshop.svg');
-const iconDrawio = require('../assets/images/icons/drawio.png');
-const iconXD = require('../assets/images/icons/exp design.svg');
+import iconFigma from '../assets/images/icons/figma.png';
+import iconPhotoshop from '../assets/images/icons/photoshop.svg';
+import iconDrawio from '../assets/images/icons/drawio.png';
+import iconXD from '../assets/images/icons/exp design.svg';
 
-// const iconPremierePro = require('../assets/images/icons/premiere pro.svg');
-// const iconLightroom = require('../assets/images/icons/lightroom.svg');
-// const iconBridge = require('../assets/images/icons/bridge.svg');
-// const iconInDesign = require('../assets/images/icons/indesign.svg');
+// import iconPremierePro from '../assets/images/icons/premiere pro.svg';
+// import iconLightroom from '../assets/images/icons/lightroom.svg';
+// import iconBridge from '../assets/images/icons/bridge.svg';
+// import iconInDesign from '../assets/images/icons/indesign.svg';
 
-const iconTrello = require('../assets/images/icons/trello.svg');
-const iconBasecamp = require('../assets/images/icons/basecamp.png');
+import iconTrello from '../assets/images/icons/trello.svg';
+import iconBasecamp from '../assets/images/icons/basecamp.png';
 
 
 /* MAIN */
